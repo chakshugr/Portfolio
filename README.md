@@ -4,8 +4,7 @@ A personal portfolio I built to practice React and put my projects in one place.
 
 ## Why I Built This
 
-I wanted a place to showcase my projects and get more hands-on experience with React. I'd been using React for a while but mostly on guided projects, so this was my first time building something from scratch on my own — deciding the structure, the design, everything.
-
+I wanted a place to showcase my projects and get more hands-on experience with React. I wanted to build something using React and which woud also add value to my resume.
 ## What's In It
 
 - **Hero** — quick intro about who I am
