@@ -1,7 +1,7 @@
 const projects = [
   {
     title: 'IT Help Desk Ticketing System',
-    period: 'June 2026',
+    period: 'July 2026',
     description:
       'A full-stack help desk ticketing app with role-based access control: users submit and track their own tickets, while an admin role (enforced via Supabase Row Level Security, not just the UI) can view every ticket, update status and priority, and filter by submitter.',
     tags: ['React', 'Supabase', 'JavaScript', 'Vite'],
