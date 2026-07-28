@@ -13,7 +13,7 @@ const projects = [
     description:
       'A full-stack task management app with a React frontend and a C# ASP.NET Core REST API backend. Supports full CRUD operations with SQLite via Entity Framework Core.',
     tags: ['React', 'C#', 'ASP.NET Core', 'SQLite', 'Entity Framework'],
-    github: 'https://github.com/chakshugr/task-manager',
+    github: 'https://github.com/chakshhhu/task-manager',
   },
   {
     title: 'Company Link Directory',

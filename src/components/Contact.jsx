@@ -39,7 +39,7 @@ export default function Contact() {
         </a>
 
         <a
-          href="https://github.com/chakshugr"
+          href="https://github.com/chakshhhu"
           target="_blank"
           rel="noopener noreferrer"
           className="flex items-center gap-3 bg-[#0F1017] border border-zinc-800/80 hover:border-amber-500/40 text-zinc-300 hover:text-white px-6 py-4 rounded-xl transition-colors group"
