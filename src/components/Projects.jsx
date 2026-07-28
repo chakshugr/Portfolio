@@ -3,9 +3,9 @@ const projects = [
     title: 'IT Help Desk Ticketing System',
     period: 'June 2026',
     description:
-      'A full-stack help desk ticketing app that allows users to submit and track IT support tickets in real time. Built with React and Supabase for live database updates and authentication.',
+      'A full-stack help desk ticketing app with role-based access control: users submit and track their own tickets, while an admin role (enforced via Supabase Row Level Security, not just the UI) can view every ticket, update status and priority, and filter by submitter.',
     tags: ['React', 'Supabase', 'JavaScript', 'Vite'],
-    github: 'https://github.com/chakshugr/helpdesk',
+    github: 'https://github.com/chakshhhu/helpdesk',
   },
   {
     title: 'Task Manager',
